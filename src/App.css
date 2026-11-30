@@ -1,0 +1,30 @@
+*{
+  margin:0px;
+  padding:0px;
+  box-sizing:border-box;
+
+}
+body{
+  background-color:black;
+
+}
+h1{
+  color:green;
+
+}
+form{
+  display:flex;
+  flex:1;
+  justify-content:center;
+}
+.container{
+  text-align:center;
+  width:90%;
+  margin:40px;
+
+
+}
+input{
+flex:1;
+
+}
