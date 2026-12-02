@@ -8,7 +8,7 @@ const App = () => {
   const [user, setUser] = useState(null);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
-  const [repo, setrepo] = useState([]);
+  const [repo , setrepo ] = useState([]);
 
   async function searchUser(e) {
     try {
